@@ -34,5 +34,6 @@ describe("Sidebar", () => {
     expect(screen.getByRole("link", { name: /protocol/i })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /negotiation/i })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /resolution/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /multi-party/i })).toBeInTheDocument();
   });
 });
