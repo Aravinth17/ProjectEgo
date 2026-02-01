@@ -9,6 +9,7 @@ import { Separator } from "@/components/ui/separator";
 import { loadLocalProfile, getStoredSessionId } from "@/lib/onboarding/session";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import {
+  CheckCircle2,
   Home,
   Handshake,
   MessageCircle,
@@ -26,6 +27,7 @@ const navItems = [
   { label: "Disputes", href: "/disputes", icon: Scale },
   { label: "Protocol", href: "/protocol", icon: Workflow },
   { label: "Negotiation", href: "/negotiation", icon: Handshake },
+  { label: "Resolution", href: "/resolution", icon: CheckCircle2 },
   { label: "Settings", href: "/settings", icon: Settings },
 ];
 
