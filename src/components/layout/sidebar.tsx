@@ -10,6 +10,7 @@ import { loadLocalProfile, getStoredSessionId } from "@/lib/onboarding/session";
 import { createSupabaseBrowserClient } from "@/lib/supabase/client";
 import {
   Home,
+  Handshake,
   MessageCircle,
   Scale,
   Settings,
@@ -24,6 +25,7 @@ const navItems = [
   { label: "Chat", href: "/chat", icon: MessageCircle },
   { label: "Disputes", href: "/disputes", icon: Scale },
   { label: "Protocol", href: "/protocol", icon: Workflow },
+  { label: "Negotiation", href: "/negotiation", icon: Handshake },
   { label: "Settings", href: "/settings", icon: Settings },
 ];
 
