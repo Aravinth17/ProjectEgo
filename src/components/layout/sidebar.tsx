@@ -17,6 +17,7 @@ import {
   Settings,
   Sparkles,
   UserRound,
+  Users,
   Workflow,
 } from "lucide-react";
 
@@ -28,6 +29,7 @@ const navItems = [
   { label: "Protocol", href: "/protocol", icon: Workflow },
   { label: "Negotiation", href: "/negotiation", icon: Handshake },
   { label: "Resolution", href: "/resolution", icon: CheckCircle2 },
+  { label: "Multi-party", href: "/multiparty", icon: Users },
   { label: "Settings", href: "/settings", icon: Settings },
 ];
 
