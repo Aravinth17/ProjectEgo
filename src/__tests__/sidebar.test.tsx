@@ -31,5 +31,6 @@ describe("Sidebar", () => {
     expect(screen.getByRole("link", { name: /onboarding/i })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /chat/i })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /disputes/i })).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: /protocol/i })).toBeInTheDocument();
   });
 });
